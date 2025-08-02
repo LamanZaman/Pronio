@@ -5,14 +5,12 @@
     "\\Pronia\\Areas",
     "\\Pronia\\Areas\\Admin",
     "\\Pronia\\Areas\\Admin\\Views",
-    "\\Pronia\\Controllers",
-    "\\Pronia\\Models",
+    "\\Pronia\\Areas\\Admin\\Views\\Product",
     "\\Pronia\\Utilities",
-    "\\Pronia\\Utilities\\Enums",
-    "\\Pronia\\Views",
-    "\\Pronia\\Views\\Account",
-    "\\Pronia\\Views\\Shop"
+    "\\Pronia\\Utilities\\Extensions",
+    "\\Pronia\\ViewModels",
+    "\\Pronia\\ViewModels\\Products"
   ],
-  "SelectedNode": "\\Pronia\\Views\\Account\\Register.cshtml",
+  "SelectedNode": "\\Pronia\\Areas\\Admin\\Controllers\\ProductController.cs",
   "PreviewInSolutionExplorer": false
 }
